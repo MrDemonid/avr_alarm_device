@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "avr-debug",
+      "displayName": "AVR Debug",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/avr-debug",
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": "cmake/toolchain-avr.cmake",
+        "CMAKE_BUILD_TYPE": "Debug"
+      },
+      "vendor": {
+        "jetbrains.com/clion": {
+          "toolchain": "MinGW"
+        }
+      }
+    }
+  ]
+}
